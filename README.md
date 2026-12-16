@@ -4,7 +4,7 @@
 
 This project was completed for the Programming for Data Scientists (MA719) module at the University of Essex. It uses Python to analyse the physical characteristics of three penguin species.
 
-## Research Question
+## Main Research Question
 
 What is the relationship between flipper length and body mass within each penguin species?
 
